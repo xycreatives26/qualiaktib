@@ -224,10 +224,37 @@
         <div style="display:flex;align-items:center;gap:14px">${I.logo(64)}<div>${this.Brand(26)}<div class="muted">Aktibong pagsusuring kwalitatibo</div></div></div>
         <p><b>QualiAktib</b> is a guided, offline aide for qualitative research. It walks you through your design, data, coding, themes and write-up, step by step, for data in English, Filipino or Taglish.</p>
         <p>Made with Filipino students and researchers in mind — undergraduates, graduate students, faculty and practitioners. It has no AI: every theme and every interpretation is your own work.</p>
+        <p><b>Author:</b> Joselito Christian Paulus M. Villanueva, M.Sc.</p>
         <p><b>Developer:</b> JCP Villanueva</p>
-        <p><b>Feedback:</b> <a href="mailto:biostatxia26@gmail.com">biostatxia26@gmail.com</a></p>
+        <p><b>Feedback:</b> <a href="mailto:xycreatives@gmail.com">xycreatives@gmail.com</a></p>
         <p><b>Privacy:</b> No account, no ads, no tracking. Your transcripts and analyses are stored only on this phone and are never uploaded. <a href="privacy.html">Read the privacy policy</a>.</p>
-        <p><b>For educational use.</b> Follow your adviser’s and institution’s requirements and ethics guidelines.</p>
+        <p><b>Disclaimer.</b> QualiAktib is for educational use only. It guides and organizes your analysis but does not replace your own judgment, your adviser, or formal training in qualitative research. Always verify your methods, coding and findings with reliable sources (the references below, your institution’s guidelines and your research adviser) and with established qualitative analysis software such as NVivo, ATLAS.ti or MAXQDA. The developer is not responsible for decisions or results based on the app. Follow your institution’s requirements and ethics guidelines.</p>
+        <p><b>References</b></p>
+        <ol class="small" style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px">
+          <li>Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology. <i>Qualitative Research in Psychology, 3</i>(2), 77–101.</li>
+          <li>Braun, V., & Clarke, V. (2019). Reflecting on reflexive thematic analysis. <i>Qualitative Research in Sport, Exercise and Health, 11</i>(4), 589–597.</li>
+          <li>Braun, V., & Clarke, V. (2021). <i>Thematic analysis: A practical guide</i>. SAGE.</li>
+          <li>Charmaz, K. (2014). <i>Constructing grounded theory</i> (2nd ed.). SAGE.</li>
+          <li>Clandinin, D. J., & Connelly, F. M. (2000). <i>Narrative inquiry: Experience and story in qualitative research</i>. Jossey-Bass.</li>
+          <li>Colaizzi, P. F. (1978). Psychological research as the phenomenologist views it. In R. S. Valle & M. King (Eds.), <i>Existential-phenomenological alternatives for psychology</i> (pp. 48–71). Oxford University Press.</li>
+          <li>Creswell, J. W., & Poth, C. N. (2018). <i>Qualitative inquiry and research design: Choosing among five approaches</i> (4th ed.). SAGE.</li>
+          <li>Enriquez, V. G. (1992). <i>From colonial to liberation psychology: The Philippine experience</i>. University of the Philippines Press.</li>
+          <li>Glaser, B. G., & Strauss, A. L. (1967). <i>The discovery of grounded theory: Strategies for qualitative research</i>. Aldine.</li>
+          <li>Guest, G., Bunce, A., & Johnson, L. (2006). How many interviews are enough? An experiment with data saturation and variability. <i>Field Methods, 18</i>(1), 59–82.</li>
+          <li>Hennink, M. M., Kaiser, B. N., & Marconi, V. C. (2017). Code saturation versus meaning saturation: How many interviews are enough? <i>Qualitative Health Research, 27</i>(4), 591–608.</li>
+          <li>Lincoln, Y. S., & Guba, E. G. (1985). <i>Naturalistic inquiry</i>. SAGE.</li>
+          <li>Pe-Pua, R. (Ed.). (1982). <i>Sikolohiyang Pilipino: Teorya, metodo at gamit</i> [Filipino psychology: Theory, method and application]. University of the Philippines Press.</li>
+          <li>Pe-Pua, R. (1989). Pagtatanong-tanong: A cross-cultural research method. <i>International Journal of Intercultural Relations, 13</i>(2), 147–163.</li>
+          <li>Polkinghorne, D. E. (1989). Phenomenological research methods. In R. S. Valle & S. Halling (Eds.), <i>Existential-phenomenological perspectives in psychology</i> (pp. 41–60). Plenum.</li>
+          <li>Republic Act No. 10173. (2012). <i>Data Privacy Act of 2012</i>. Republic of the Philippines.</li>
+          <li>Saldaña, J. (2021). <i>The coding manual for qualitative researchers</i> (4th ed.). SAGE.</li>
+          <li>Sandelowski, M. (2000). Whatever happened to qualitative description? <i>Research in Nursing & Health, 23</i>(4), 334–340.</li>
+          <li>Santiago, C. E., & Enriquez, V. G. (1976). Tungo sa makapilipinong pananaliksik. <i>Sikolohiyang Pilipino: Mga Ulat at Balita, 1</i>(4), 3–10.</li>
+          <li>Stake, R. E. (1995). <i>The art of case study research</i>. SAGE.</li>
+          <li>Strauss, A., & Corbin, J. (1998). <i>Basics of qualitative research: Techniques and procedures for developing grounded theory</i> (2nd ed.). SAGE.</li>
+          <li>van Manen, M. (1990). <i>Researching lived experience: Human science for an action sensitive pedagogy</i>. State University of New York Press.</li>
+          <li>Yin, R. K. (2018). <i>Case study research and applications: Design and methods</i> (6th ed.). SAGE.</li>
+        </ol>
         <p class="muted small">Built with Preact (MIT), htm (Apache-2.0), Inter, Nunito and Space Grotesk fonts (SIL OFL). © 2026 jcpmvillanueva. All rights reserved.</p>
         <p class="muted small">Mabuhay ang Kabataang Pilipino!</p>
       </div></div>`;

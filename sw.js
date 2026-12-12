@@ -1,4 +1,4 @@
-const CACHE = 'qualiaktib-v1.0.0';
+const CACHE = 'qualiaktib-v1.0.1';
 const FILES = [
  "./", "./index.html", "./privacy.html", "./manifest.webmanifest",
  "./preact.min.js", "./htm.js", "./lib.js", "./content.js", "./app.js", "./fonts.css",
