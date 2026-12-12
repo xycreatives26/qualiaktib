@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "QualiAktib",
+  "short_name": "QualiAktib",
+  "description": "Guided, offline qualitative data analysis for English, Filipino and Taglish data",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#7A1420",
+  "theme_color": "#7A1420",
+  "lang": "en",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/screenshot-1.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Home: your qualitative analysis aide" },
+    { "src": "screenshots/screenshot-2.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Step-by-step method guidance" },
+    { "src": "screenshots/screenshot-3.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Code Taglish transcripts by participant or by question" },
+    { "src": "screenshots/screenshot-4.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Build themes and subthemes" },
+    { "src": "screenshots/screenshot-5.png", "sizes": "1080x1920", "type": "image/png", "form_factor": "narrow", "label": "Write up with your quotes and export to Word" }
+  ]
+}

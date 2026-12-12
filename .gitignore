@@ -1,0 +1,14 @@
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
+
+# Never commit Play Store signing material from PWABuilder
+*.keystore
+*.jks
+signing-key-info.txt
+*.aab
+*.apk

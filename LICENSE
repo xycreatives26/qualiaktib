@@ -1,0 +1,12 @@
+Copyright (c) 2026 jcpmvillanueva (JCP Villanueva). All rights reserved.
+
+The QualiAktib source code, guide content, icons, screenshots and graphics in
+this repository may not be copied, modified or redistributed without written
+permission from the copyright holder. The app itself may be used freely at its
+published address.
+
+Third-party components bundled here keep their own licenses:
+- Preact — MIT License (preact-LICENSE.txt)
+- htm — Apache License 2.0 (htm-LICENSE.txt)
+- Fonts Inter, Nunito and Space Grotesk — SIL Open Font License 1.1
+  (fonts/OFL-LICENSE.txt)
